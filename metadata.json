@@ -1,0 +1,6 @@
+{
+  "name": "CM Shop.pk - Mobile Accessories",
+  "description": "Online store for premium mobile accessories, microphones, tripods, lighting, gimbals, and smart gadgets in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

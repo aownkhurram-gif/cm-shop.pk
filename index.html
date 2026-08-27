@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CM Shop.pk - Premium Mobile & Vlogging Accessories Pakistan</title>
+  <meta name="description" content="Buy Boya & Maono Wireless Mics, Jmary Tripods, RGB Ring Lights, Ronin Fast Chargers & Mobile Accessories in Pakistan with Quick Delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    :root {
+      --primary: #FF6A00;
+      --primary-hover: #e05d00;
+      --dark: #111111;
+      --zinc-800: #27272a;
+      --zinc-900: #18181b;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-600: #4b5563;
+      --gray-800: #1f2937;
+      --gray-900: #111827;
+      --font: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    body {
+      font-family: var(--font);
+      background-color: var(--gray-50);
+      color: var(--gray-900);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; outline: none; background: none; font-family: inherit; }
+    input, select, textarea { font-family: inherit; }
+
+    /* Layout Containers */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Marquee Top Bar */
+    .top-bar {
+      background: #000;
+      color: #fff;
+      font-size: 11px;
+      padding: 6px 16px;
+      border-bottom: 1px solid #27272a;
+      overflow: hidden;
+      position: relative;
+      z-index: 30;
+    }
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .marquee-wrapper {
+      overflow: hidden;
+      white-space: nowrap;
+      flex: 1;
+      margin: 0 12px;
+    }
+    .marquee-content {
+      display: inline-block;
+      animation: marquee 32s linear infinite;
+      color: #e4e4e7;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Header */
+    .main-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #fff;
+      border-bottom: 1px solid #f3f4f6;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand-logo {
+      font-size: 24px;
+      font-weight: 900;
+      color: #111;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    .brand-logo span {
+      color: var(--primary);
+    }
+
+    /* Search Bar */
+    .search-box {
+      flex: 1;
+      max-width: 600px;
+      display: flex;
+      align-items: center;
+      height: 42px;
+      border: 2px solid var(--primary);
+      border-radius: 10px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .search-category-select {
+      background: #f9fafb;
+      border: none;
+      border-right: 1px solid #e5e7eb;
+      height: 100%;
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #374151;
+      outline: none;
+      cursor: pointer;
+    }
+    .search-input {
+      flex: 1;
+      height: 100%;
+      border: none;
+      padding: 0 14px;
+      font-size: 13px;
+      color: #111;
+      outline: none;
+    }
+    .search-btn {
+      background: var(--primary);
+      color: #fff;
+      height: 100%;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .search-btn:hover { background: var(--primary-hover); }
+
+    /* Header Actions */
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .action-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      color: #374151;
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.2s;
+      position: relative;
+    }
+    .action-btn:hover {
+      background: var(--gray-100);
+      color: #000;
+    }
+    .badge-count {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 900;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cart-widget {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      padding: 6px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .cart-widget:hover { background: #f3f4f6; }
+
+    /* Navigation Bar */
+    .main-nav {
+      background: #fff;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 8px 0;
+    }
+    .all-cat-btn {
+      background: var(--primary);
+      color: #fff;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .all-cat-btn:hover { background: var(--primary-hover); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .nav-links li button {
+      color: #4b5563;
+      padding: 4px 0;
+      transition: color 0.15s;
+    }
+    .nav-links li button:hover, .nav-links li.active button {
+      color: var(--primary);
+    }
+
+    /* Hero Banner Slider */
+    .hero-section {
+      padding: 16px 0;
+    }
+    .hero-banner {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #18181b;
+      color: #fff;
+      min-height: 380px;
+      display: flex;
+      align-items: center;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.35;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 620px;
+      padding: 40px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    .hero-desc {
+      font-size: 14px;
+      color: #d1d5db;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    .hero-btn {
+      background: var(--primary);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 10px 24px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+    .hero-btn:hover { background: var(--primary-hover); }
+
+    /* Section Titles */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 900;
+      text-transform: uppercase;
+      border-left: 4px solid var(--primary);
+      padding-left: 12px;
+      color: #111;
+      letter-spacing: -0.3px;
+    }
+
+    /* Category Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .cat-card {
+      background: #fff;
+      border: 1px solid #f3f4f6;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .cat-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transform: translateY(-2px);
+    }
+    .cat-img-box {
+      width: 100%;
+      aspect-ratio: 1/1;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 8px;
+      background: #f3f4f6;
+    }
+    .cat-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .cat-card:hover img { transform: scale(1.06); }
+    .cat-name {
+      font-size: 12px;
+      font-weight: 800;
+      color: #111;
+      line-height: 1.2;
+    }
+    .cat-count {
+      font-size: 10px;
+      color: #6b7280;
+      margin-top: 2px;
+    }
+
+    /* Product Grid */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .filter-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+    }
+    .filter-tab-btn {
+      background: #f3f4f6;
+      color: #4b5563;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .filter-tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+    .sort-select {
+      background: #f3f4f6;
+      border: 1px solid #e5e7eb;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .prod-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    @media (min-width: 1200px) {
+      .prod-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .cat-grid { grid-template-columns: repeat(3, 1fr); }
+      .prod-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .prod-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .hero-content { padding: 24px; }
+      .hero-title { font-size: 24px; }
+      .main-nav { display: none; }
+    }
+
+    /* Product Card */
+    .prod-card {
+      background: #fff;
+      border: 1px solid #f3f4f6;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+    .prod-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+      transform: translateY(-2px);
+    }
+    .prod-img-box {
+      width: 100%;
+      aspect-ratio: 1/1;
+      border-radius: 8px;
+      background: #f9fafb;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .prod-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .prod-card:hover .prod-img-box img { transform: scale(1.05); }
+    .discount-badge {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      background: #ef4444;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+    .wish-btn {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9ca3af;
+      transition: all 0.2s;
+      z-index: 5;
+    }
+    .wish-btn:hover, .wish-btn.active {
+      color: #f43f5e;
+      background: #fff;
+    }
+    .prod-brand {
+      font-size: 10px;
+      font-weight: 800;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .prod-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #111;
+      line-height: 1.3;
+      height: 32px;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      margin-top: 2px;
+      transition: color 0.15s;
+    }
+    .prod-card:hover .prod-title { color: var(--primary); }
+    .prod-rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10px;
+      color: #f59e0b;
+      margin-top: 4px;
+    }
+    .prod-rating span { color: #9ca3af; }
+    .prod-bottom {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #f9fafb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .prod-price {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--primary);
+    }
+    .prod-old-price {
+      font-size: 11px;
+      color: #9ca3af;
+      text-decoration: line-through;
+      margin-left: 4px;
+    }
+    .add-cart-btn {
+      background: var(--primary);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.2s;
+    }
+    .add-cart-btn:hover { background: var(--primary-hover); }
+
+    /* Features Bar */
+    .features-bar {
+      background: #fff;
+      border-top: 1px solid #f3f4f6;
+      border-bottom: 1px solid #f3f4f6;
+      padding: 16px 0;
+      margin: 24px 0;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #f9fafb;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #f3f4f6;
+    }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #fff7ed;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      shrink-0: 0;
+    }
+    .feature-title {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #111;
+      line-height: 1.2;
+    }
+    .feature-desc {
+      font-size: 10px;
+      color: #6b7280;
+    }
+    @media (max-width: 768px) {
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* Reels Section */
+    .reels-section {
+      background: #09090b;
+      color: #fff;
+      padding: 24px 0;
+      margin: 24px 0;
+    }
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 768px) {
+      .reels-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .reel-card {
+      position: relative;
+      aspect-ratio: 9/16;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #18181b;
+      border: 1px solid #27272a;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+    .reel-card:hover { border-color: var(--primary); }
+    .reel-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.8;
+      transition: transform 0.4s;
+    }
+    .reel-card:hover .reel-bg { transform: scale(1.05); }
+    .reel-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.6) 100%);
+    }
+    .reel-content {
+      position: relative;
+      z-index: 2;
+    }
+    .reel-duration {
+      background: rgba(0,0,0,0.7);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+    .reel-play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .reel-title {
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+    .reel-prod-tag {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(4px);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Reviews Section */
+    .reviews-summary {
+      background: #f9fafb;
+      border: 1px solid #f3f4f6;
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 16px;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 900px) {
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 550px) {
+      .reviews-grid { grid-template-columns: 1fr; }
+      .reviews-summary { flex-direction: column; align-items: flex-start; }
+    }
+    .review-card {
+      background: #fff;
+      border: 1px solid #f3f4f6;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .review-stars {
+      color: #f59e0b;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+    .review-text {
+      font-size: 12px;
+      color: #374151;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .review-urdu {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 11px;
+      line-height: 2.1;
+      direction: rtl;
+      text-align: right;
+      background: #fff7ed;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      color: #9a3412;
+    }
+    .review-author {
+      font-size: 11px;
+      font-weight: 800;
+      color: #111;
+    }
+    .review-city {
+      font-size: 10px;
+      color: #9ca3af;
+    }
+
+    /* Footer */
+    .main-footer {
+      background: #09090b;
+      color: #a1a1aa;
+      padding: 40px 0 20px;
+      font-size: 12px;
+      border-top: 1px solid #27272a;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 30px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #27272a;
+    }
+    @media (max-width: 800px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
+    .footer-col h4 {
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      border-left: 3px solid var(--primary);
+      padding-left: 8px;
+    }
+    .footer-col ul {
+      list-style: none;
+    }
+    .footer-col ul li {
+      margin-bottom: 8px;
+    }
+    .footer-col ul li a:hover {
+      color: var(--primary);
+    }
+    .advance-badge {
+      background: #18181b;
+      border: 1px solid #3f3f46;
+      border-radius: 8px;
+      padding: 10px;
+      color: #fbbf24;
+      font-size: 11px;
+      margin-top: 12px;
+    }
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11px;
+    }
+
+    /* Floating WhatsApp Button */
+    .float-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      color: #fff;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+      z-index: 100;
+      transition: transform 0.2s;
+    }
+    .float-wa:hover { transform: scale(1.1); }
+
+    /* Modals & Drawers */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(3px);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-card {
+      background: #fff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 650px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      position: relative;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    .close-modal-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-size: 20px;
+      color: #6b7280;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .close-modal-btn:hover { color: #000; background: #e5e7eb; }
+
+    /* Cart Drawer */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 1000;
+      display: none;
+    }
+    .drawer-overlay.active { display: block; }
+    .drawer-panel {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+      max-width: 420px;
+      height: 100%;
+      background: #fff;
+      z-index: 1001;
+      display: flex;
+      flex-direction: column;
+      transition: right 0.3s ease;
+      box-shadow: -4px 0 24px rgba(0,0,0,0.15);
+    }
+    .drawer-panel.active { right: 0; }
+    .drawer-header {
+      padding: 16px;
+      border-bottom: 1px solid #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+    }
+    .drawer-footer {
+      padding: 16px;
+      border-top: 1px solid #f3f4f6;
+      background: #fafafa;
+    }
+    .cart-item {
+      display: flex;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .cart-item-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 6px;
+      object-fit: cover;
+      background: #f3f4f6;
+    }
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* Checkout & Forms */
+    .form-group {
+      margin-bottom: 12px;
+    }
+    .form-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      color: #374151;
+    }
+    .form-input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+    }
+    .form-input:focus { border-color: var(--primary); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #111;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 2000;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- Top Scrolling Info Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span style="color:var(--primary); font-weight:800;">📍 Khushab, PK</span>
+        <span style="color:#52525b;">|</span>
+        <span>Support: Sat–Thu (10:30AM – 8PM)</span>
+      </div>
+      <div class="marquee-wrapper">
+        <div class="marquee-content">
+          ⚡ Rs.500/- Advance Required For Order Confirmation • Self Pickup Available For Customers in District Khushab • 100% Original Genuine Gear with Replacement Warranty • Rs.15,000+ Orders Require 20% Advance • Fast 24-Hour Dispatch Across Pakistan • 
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <a href="https://wa.me/923000000000" target="_blank" style="color:var(--primary); font-weight:800;">WhatsApp Support</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="header-row">
+        
+        <!-- Logo -->
+        <div class="brand-logo" onclick="filterCategory('All Categories')">
+          CMSHOP<span>.PK</span>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-box">
+          <select id="searchCategorySelect" class="search-category-select" onchange="performSearch()">
+            <option value="">All Categories</option>
+            <option value="Microphones">Microphones</option>
+            <option value="Tripods & Gimbals">Tripods & Gimbals</option>
+            <option value="Studio & Ring Lights">Studio & Ring Lights</option>
+            <option value="Cables & Fast Chargers">Cables & Chargers</option>
+            <option value="Car & Desk Holders">Car & Desk Holders</option>
+            <option value="Smart Gadgets & Audio">Audio & Gadgets</option>
+          </select>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search Boya mics, Jmary tripods, RGB lights..." oninput="performSearch()" />
+          <button class="search-btn" onclick="performSearch()">🔍</button>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="header-actions">
+          <button class="action-btn" onclick="openWishlistModal()">
+            <span>❤️</span>
+            <span class="badge-count" id="wishlistCount">0</span>
+          </button>
+          
+          <button class="action-btn" onclick="openAccountModal()">
+            <span>👤</span>
+            <span>Account</span>
+          </button>
+
+          <div class="cart-widget" onclick="openCartDrawer()">
+            <div style="position:relative;">
+              <span style="font-size:18px;">🛍️</span>
+              <span class="badge-count" id="cartCount">0</span>
+            </div>
+            <div style="display:flex; flex-direction:column; text-align:left; line-height:1.1;">
+              <span style="font-size:10px; color:#6b7280; font-weight:700; text-transform:uppercase;">My Cart</span>
+              <span style="font-size:13px; font-weight:900; color:#111;" id="cartTotalHeader">Rs. 0</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="main-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <button class="all-cat-btn" onclick="filterCategory('All Categories')">
+          <span>☰</span> ALL CATEGORIES
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li class="active"><button onclick="filterCategory('All Categories')">All Products</button></li>
+          <li><button onclick="filterCategory('Microphones')">Microphones</button></li>
+          <li><button onclick="filterCategory('Tripods & Gimbals')">Tripods</button></li>
+          <li><button onclick="filterCategory('Studio & Ring Lights')">Ring Lights</button></li>
+          <li><button onclick="filterCategory('Cables & Fast Chargers')">Fast Chargers</button></li>
+          <li><button onclick="filterCategory('Car & Desk Holders')">Holders</button></li>
+          <li><button onclick="filterCategory('Smart Gadgets & Audio')">Audio</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-banner" id="heroBanner">
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80" alt="Hero" class="hero-bg" id="heroImg" />
+        <div class="hero-content">
+          <span class="hero-badge" id="heroBadge">🔥 TOP SELLING IN PAKISTAN</span>
+          <h1 class="hero-title" id="heroTitle">Pro Content Creator & Vlogging Gear</h1>
+          <p class="hero-desc" id="heroDesc">Upgrade your TikTok & YouTube audio with Boya & Maono wireless microphones at guaranteed lowest wholesale rates.</p>
+          <button class="hero-btn" onclick="filterCategory('Microphones')">
+            <span>Shop Collection</span> →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category Grid -->
+  <section style="padding: 16px 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Shop By Category</h2>
+        <button onclick="filterCategory('All Categories')" style="font-size:12px; font-weight:800; color:var(--primary); text-transform:uppercase;">View All →</button>
+      </div>
+      <div class="cat-grid" id="categoryGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section style="padding: 16px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Best Selling Products</h2>
+          <p style="font-size:12px; color:#6b7280; margin-top:4px; padding-left:12px;">Handpicked studio & mobile accessories with 100% genuine guarantee & Rs.500 advance confirmation.</p>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-bar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab-btn active" onclick="filterCategory('All Categories')">All</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Microphones')">Mics</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Tripods & Gimbals')">Tripods</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Studio & Ring Lights')">Lights</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Cables & Fast Chargers')">Chargers</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Car & Desk Holders')">Holders</button>
+          <button class="filter-tab-btn" onclick="filterCategory('Smart Gadgets & Audio')">Audio</button>
+        </div>
+        <select class="sort-select" id="sortSelect" onchange="sortProducts()">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="prod-grid" id="productGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Trust Bar -->
+  <section class="features-bar">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">🚚</div>
+          <div>
+            <div class="feature-title">Fast Delivery</div>
+            <div class="feature-desc">Dispatched within 24 hours</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🛡️</div>
+          <div>
+            <div class="feature-title">100% Original</div>
+            <div class="feature-desc">Authentic Boya, Maono, Jmary</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">💳</div>
+          <div>
+            <div class="feature-title">Advance + COD</div>
+            <div class="feature-desc">Rs.500 confirmation advance</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎧</div>
+          <div>
+            <div class="feature-title">Active Support</div>
+            <div class="feature-desc">Sat–Thu (10:30AM – 8PM)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Reels Section -->
+  <section class="reels-section">
+    <div class="container">
+      <div class="section-header" style="border-color:#27272a;">
+        <div>
+          <h2 class="section-title" style="color:#fff;">Watch Hands-On Reels</h2>
+          <p style="font-size:12px; color:#a1a1aa; margin-top:4px; padding-left:12px;">Real mic noise cancellation tests, tripod strength reviews & LED lighting demos.</p>
+        </div>
+        <a href="https://instagram.com" target="_blank" style="color:var(--primary); font-size:12px; font-weight:800; text-transform:uppercase;">Follow @cmshop.pk →</a>
+      </div>
+      <div class="reels-grid" id="reelsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section style="padding: 24px 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Customer Reviews</h2>
+      </div>
+
+      <div class="reviews-summary">
+        <div>
+          <h3 style="font-size:18px; font-weight:900;">4.9 / 5 Overall Rating</h3>
+          <p style="font-size:12px; color:#6b7280;">Based on 1,069+ verified orders across Lahore, Karachi, Islamabad & Khushab.</p>
+        </div>
+        <div style="font-size:13px; font-weight:800; color:#059669; background:#ecfdf5; padding:6px 14px; border-radius:8px; border:1px solid #a7f3d0;">
+          ✓ 100% Genuine Verified Buyers
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="color:#fff; margin-bottom:12px;">CMSHOP<span>.PK</span></div>
+          <p style="line-height:1.6; color:#a1a1aa; font-size:12px;">CM Shop.pk is Pakistan's leading online store for 100% original vlogging gear, wireless microphones (Boya, Maono), heavy-duty Jmary tripods, RGB studio ring lights, Ronin turbo chargers & mobile accessories.</p>
+          <div class="advance-badge">
+            ⚠️ <strong>Order Policy:</strong> Rs.500 Advance is required via JazzCash / Easypaisa to confirm all nationwide COD parcels. Self-pickup is available in District Khushab.
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Categories</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="filterCategory('Microphones')">Boya & Maono Mics</a></li>
+            <li><a href="javascript:void(0)" onclick="filterCategory('Tripods & Gimbals')">Jmary 6ft Tripods</a></li>
+            <li><a href="javascript:void(0)" onclick="filterCategory('Studio & Ring Lights')">18-inch RGB Ring Lights</a></li>
+            <li><a href="javascript:void(0)" onclick="filterCategory('Cables & Fast Chargers')">65W GaN Fast Chargers</a></li>
+            <li><a href="javascript:void(0)" onclick="filterCategory('Car & Desk Holders')">MagSafe Car Mounts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="openAccountModal()">Track Order Status</a></li>
+            <li><a href="javascript:void(0)" onclick="showToast('Return policy: 7 days check warranty')">Return & Refund Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="showToast('Shipping: 2-3 business days across Pakistan')">Shipping & Delivery Rates</a></li>
+            <li><a href="javascript:void(0)" onclick="openAccountModal()">Khushab Store Self-Pickup</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact & Support</h4>
+          <p style="margin-bottom:8px;">📍 Main City Branch, Khushab, Punjab, PK</p>
+          <p style="margin-bottom:8px;">📞 Helpline: 0300-CMSHOP (0300-0000000)</p>
+          <p style="margin-bottom:8px;">⏰ Sat–Thu: 10:30 AM – 8:00 PM</p>
+          <p style="color:#22c55e; font-weight:800; margin-top:8px;">WhatsApp: +92 300 0000000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 CM Shop.pk. All Rights Reserved. Built for creators in Pakistan.</div>
+        <div>Payments Accepted: JazzCash • Easypaisa • Bank Transfer • Cash on Delivery</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/923000000000?text=Hi%20CM%20Shop%20Pakistan" target="_blank" class="float-wa" title="Chat on WhatsApp">💬</a>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-overlay" id="cartOverlay" onclick="closeCartDrawer()"></div>
+  <div class="drawer-panel" id="cartDrawer">
+    <div class="drawer-header">
+      <h3 style="font-size:16px; font-weight:900;">Your Shopping Cart (<span id="drawerCartCount">0</span>)</h3>
+      <button onclick="closeCartDrawer()" style="font-size:20px; font-weight:700;">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Rendered by JS -->
+    </div>
+    <div class="drawer-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px; color:#4b5563;">
+        <span>Subtotal</span>
+        <strong style="color:#111;" id="drawerSubtotal">Rs. 0</strong>
+      </div>
+      <div style="background:#fff7ed; border:1px solid #fed7aa; padding:8px 12px; border-radius:8px; font-size:11px; color:#9a3412; margin-bottom:12px;">
+        ⚠️ <strong>Advance Notice:</strong> Rs.500 advance deposit is required to confirm COD parcel delivery.
+      </div>
+      <button onclick="proceedToCheckout()" style="width:100%; background:var(--primary); color:#fff; padding:12px; border-radius:8px; font-weight:900; font-size:14px; text-transform:uppercase;">
+        Proceed to Checkout →
+      </button>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-card">
+      <button class="close-modal-btn" onclick="closeProductModal()">✕</button>
+      <div id="productModalContent">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal-card" style="max-width:550px;">
+      <button class="close-modal-btn" onclick="closeCheckoutModal()">✕</button>
+      <h2 style="font-size:18px; font-weight:900; margin-bottom:16px; border-left:4px solid var(--primary); padding-left:10px;">Complete Your Order</h2>
+      
+      <form id="checkoutForm" onsubmit="handlePlaceOrder(event)">
+        <div class="form-group">
+          <label class="form-label">Full Name *</label>
+          <input type="text" id="custName" class="form-input" placeholder="e.g. Ali Ahmed" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">WhatsApp / Phone Number *</label>
+          <input type="tel" id="custPhone" class="form-input" placeholder="e.g. 0300 1234567" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Destination City *</label>
+          <select id="custCity" class="form-input" required>
+            <option value="Khushab">Khushab (Self Pickup / Local)</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Rawalpindi">Rawalpindi</option>
+            <option value="Faisalabad">Faisalabad</option>
+            <option value="Multan">Multan</option>
+            <option value="Peshawar">Peshawar</option>
+            <option value="Quetta">Quetta</option>
+            <option value="Sargodha">Sargodha</option>
+            <option value="Gujranwala">Gujranwala</option>
+            <option value="Sialkot">Sialkot</option>
+            <option value="Other City">Other City in Pakistan</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Complete Street Address / House No *</label>
+          <textarea id="custAddress" class="form-input" rows="2" placeholder="House #, Street, Area landmark" required></textarea>
+        </div>
+
+        <div style="background:#f9fafb; border:1px solid #e5e7eb; padding:12px; border-radius:8px; margin:16px 0; font-size:12px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span>Order Amount:</span>
+            <strong id="checkoutSubtotal">Rs. 0</strong>
+          </div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <span>Delivery Charges:</span>
+            <span style="color:#059669; font-weight:700;">Rs. 250 (TCS / Leopard)</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px; padding-top:4px; border-top:1px solid #e5e7eb; font-size:14px; font-weight:900;">
+            <span>Total Payable:</span>
+            <span style="color:var(--primary);" id="checkoutGrandTotal">Rs. 0</span>
+          </div>
+          <div style="color:#b45309; font-size:11px; margin-top:6px;">
+            * Rs.500 advance confirmation will be adjusted in your total parcel bill.
+          </div>
+        </div>
+
+        <button type="submit" style="width:100%; background:var(--primary); color:#fff; padding:14px; border-radius:8px; font-weight:900; font-size:15px; text-transform:uppercase;">
+          Confirm Order via WhatsApp (Rs.500 Advance) →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div class="modal-overlay" id="wishlistModal">
+    <div class="modal-card" style="max-width:500px;">
+      <button class="close-modal-btn" onclick="closeWishlistModal()">✕</button>
+      <h2 style="font-size:18px; font-weight:900; margin-bottom:16px;">My Saved Items (Wishlist)</h2>
+      <div id="wishlistContainer">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Account Modal -->
+  <div class="modal-overlay" id="accountModal">
+    <div class="modal-card" style="max-width:450px;">
+      <button class="close-modal-btn" onclick="closeAccountModal()">✕</button>
+      <h2 style="font-size:18px; font-weight:900; margin-bottom:16px;">Customer Account & Order Tracking</h2>
+      <div class="form-group">
+        <label class="form-label">Phone / WhatsApp Number</label>
+        <input type="tel" class="form-input" placeholder="0300 0000000" />
+      </div>
+      <button onclick="showToast('Verification code sent to your phone'); closeAccountModal();" style="width:100%; background:#111; color:#fff; padding:12px; border-radius:8px; font-weight:800; margin-bottom:12px;">
+        Sign In / Track Orders
+      </button>
+      <div style="font-size:11px; color:#6b7280; text-align:center;">
+        Store Location: District Khushab, Punjab, Pakistan.<br>
+        Direct Hotline: +92 300 0000000
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastBox">
+    <span>✓</span> <span id="toastMsg">Product added</span>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC & DUMMY DATA -->
+  <script>
+    // --- 1. DUMMY PRODUCTS & DATA ---
+    const PRODUCTS = [
+      {
+        id: "prod-1",
+        title: "Boya BY-V20 Dual Wireless Microphone Type-C & iPhone Noise Reduction Mic",
+        brand: "Boya",
+        category: "Microphones",
+        price: 3499,
+        originalPrice: 4999,
+        discountPercentage: 30,
+        rating: 5,
+        reviewsCount: 142,
+        image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80",
+        description: "Original Boya BY-V20 2-Person Wireless Microphone system with crystal-clear 48kHz audio clarity, AI active noise cancellation, and plug-and-play seamless recording for TikTok, YouTube, Reels and Interviews."
+      },
+      {
+        id: "prod-2",
+        title: "Jmary KP-2264 Heavy Duty Professional Camera & Mobile Tripod Stand (6ft)",
+        brand: "Jmary",
+        category: "Tripods & Gimbals",
+        price: 3850,
+        originalPrice: 5500,
+        discountPercentage: 30,
+        rating: 5,
+        reviewsCount: 218,
+        image: "https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?auto=format&fit=crop&w=800&q=80",
+        description: "The most popular heavy-duty tripod in Pakistan! Built with durable aviation-grade aluminum alloy, 3-way fluid pan head for smooth 360 degree panoramic video shooting."
+      },
+      {
+        id: "prod-3",
+        title: "Maono AU-PM421 Professional USB Studio Cardioid Condenser Podcasting Mic",
+        brand: "Maono",
+        category: "Microphones",
+        price: 6800,
+        originalPrice: 8999,
+        discountPercentage: 24,
+        rating: 5,
+        reviewsCount: 95,
+        image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80",
+        description: "Professional Studio Grade 192kHz/24bit sampling rate condenser mic with one-touch capacitive mute button and touch gain knob. Perfect for streaming, podcasting & studio vocal recording."
+      },
+      {
+        id: "prod-4",
+        title: "18-inch RGB Professional Ring Light Kit with 7ft Stand & 3 Mobile Holders",
+        brand: "RGB Pro",
+        category: "Studio & Ring Lights",
+        price: 4950,
+        originalPrice: 6999,
+        discountPercentage: 29,
+        rating: 5,
+        reviewsCount: 167,
+        image: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80",
+        description: "Giant 18-inch multi-color RGB ring light designed for makeup artists, beauty salons, TikTokers, YouTubers and professional studio creators. Features 26 dynamic RGB modes."
+      },
+      {
+        id: "prod-5",
+        title: "Ronin R-740 65W GaN Super Fast Charger with Dual Type-C & USB-A Ports",
+        brand: "Ronin",
+        category: "Cables & Fast Chargers",
+        price: 3200,
+        originalPrice: 4200,
+        discountPercentage: 24,
+        rating: 5,
+        reviewsCount: 184,
+        image: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+        description: "Next-generation Gallium Nitride (GaN) 65W ultra-compact supercharger. Charges MacBook Pro, iPhone 15/16, Samsung Galaxy S24 Ultra and laptops at full maximum PD speed."
+      },
+      {
+        id: "prod-6",
+        title: "Baseus MagSafe 15W Wireless Magnetic Car Mount Holder & Air Vent Clip",
+        brand: "Baseus",
+        category: "Car & Desk Holders",
+        price: 2750,
+        originalPrice: 3800,
+        discountPercentage: 28,
+        rating: 5,
+        reviewsCount: 112,
+        image: "https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=800&q=80",
+        description: "Premium aircraft aluminum magnetic car holder with Qi 15W fast wireless charging for iPhone 12-16 and MagSafe cases. Built with 16 strong N52 neodymium magnets."
+      },
+      {
+        id: "prod-7",
+        title: "Hohem iSteady Mobile+ 3-Axis Handheld Smartphone Gimbal Stabilizer",
+        brand: "Hohem",
+        category: "Tripods & Gimbals",
+        price: 13500,
+        originalPrice: 17500,
+        discountPercentage: 23,
+        rating: 5,
+        reviewsCount: 78,
+        image: "https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?auto=format&fit=crop&w=800&q=80",
+        description: "Cinematic anti-shake 3-axis gimbal stabilizer. Create ultra-smooth cinematic footage, Inception 600-degree auto rotation, AI Face/Object tracking."
+      },
+      {
+        id: "prod-8",
+        title: "Ronin R-520 True Wireless ANC Earbuds with 40H Playtime & Low Latency Gaming",
+        brand: "Ronin",
+        category: "Smart Gadgets & Audio",
+        price: 4450,
+        originalPrice: 5999,
+        discountPercentage: 26,
+        rating: 5,
+        reviewsCount: 139,
+        image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+        description: "Active Noise Cancelling (ANC) True Wireless Earbuds tuned with 13mm heavy bass drivers, 4-Mic ENC for crystal-clear call quality in outdoor traffic."
+      }
+    ];
+
+    const CATEGORIES = [
+      { name: "Microphones", image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80", count: 24 },
+      { name: "Tripods & Gimbals", image: "https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?auto=format&fit=crop&w=600&q=80", count: 32 },
+      { name: "Studio & Ring Lights", image: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=600&q=80", count: 18 },
+      { name: "Cables & Fast Chargers", image: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80", count: 45 },
+      { name: "Car & Desk Holders", image: "https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=600&q=80", count: 29 },
+      { name: "Smart Gadgets & Audio", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80", count: 38 }
+    ];
+
+    const REELS = [
+      { id: 1, title: "Boya BY-V20 Noise Cancellation Outdoor Test in Traffic 🎤", thumbnail: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80", prodTitle: "Boya BY-V20 Mic", price: "3,499", duration: "0:45" },
+      { id: 2, title: "Jmary KP-2264 6ft Tripod Stress Test! Heavy Quality 📱", thumbnail: "https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?auto=format&fit=crop&w=600&q=80", prodTitle: "Jmary KP-2264 6ft Tripod", price: "3,850", duration: "0:38" },
+      { id: 3, title: "18-inch RGB Ring Light 26 Dynamic Color Modes Demo 💡", thumbnail: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=600&q=80", prodTitle: "18-inch RGB Ring Light", price: "4,950", duration: "0:52" },
+      { id: 4, title: "Ronin 65W GaN Super Charger 0 to 80% Turbo Test ⚡", thumbnail: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80", prodTitle: "Ronin 65W GaN Charger", price: "3,200", duration: "0:40" }
+    ];
+
+    const REVIEWS = [
+      { author: "Muhammad Hamza", city: "Lahore", comment: "Boya mic ki sound quality kamaal hai! CM Shop se 2nd time order kiya hai. Delivery bht fast thi Lahore mein next day mil gaya. Advance 500 dia tha baqi COD.", urdu: "ماشاءاللہ بہت زبردست پروڈکٹ ہے۔ اصل مال ہے اور پیکنگ بہترین تھی!" },
+      { author: "Usman Tariq", city: "District Khushab", comment: "I did self-pickup directly from Khushab branch. Jmary 2264 tripod is 100% original, heavy duty metal. Staff was very cooperative. Highly recommended!", urdu: "خوشاب میں اتنی معیاری دکان ہونا خوش آئند ہے۔ جے میری ٹرائی پوڈ انتہائی مضبوط ہے۔" },
+      { author: "Ayesha Malik", city: "Islamabad", comment: "Ordered 18 inch RGB Ring Light for my salon makeup videos. The brightness is super powerful and wireless remote makes it so easy. Best price in Pakistan.", urdu: "رنگ لائٹ بہت شاندار ہے، میک اپ ویڈیوز کے لیے پرفیکٹ رزلٹ ہے!" },
+      { author: "Kamran Shah", city: "Karachi", comment: "Ronin 65W GaN charger charges my MacBook Air and iPhone 15 Pro together at lightning fast speed without any heating. Genuine product.", urdu: "کراچی میں 3 دن میں پارسل مل گیا۔ کوالٹی A1 ہے۔" }
+    ];
+
+    // --- 2. STATE ---
+    let currentCategory = 'All Categories';
+    let cart = [];
+    let wishlist = [];
+
+    // --- 3. RENDER FUNCTIONS ---
+    function renderCategories() {
+      const container = document.getElementById('categoryGrid');
+      container.innerHTML = CATEGORIES.map(c => `
+        <div class="cat-card" onclick="filterCategory('${c.name}')">
+          <div class="cat-img-box">
+            <img src="${c.image}" alt="${c.name}" />
+          </div>
+          <div class="cat-name">${c.name}</div>
+          <div class="cat-count">${c.count}+ Products</div>
+        </div>
+      `).join('');
+    }
+
+    function renderProducts(list) {
+      const container = document.getElementById('productGrid');
+      if (list.length === 0) {
+        container.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:40px; background:#fff; border-radius:12px; border:1px dashed #d1d5db;">No products found.</div>`;
+        return;
+      }
+      container.innerHTML = list.map(p => {
+        const isWish = wishlist.includes(p.id);
+        return `
+          <div class="prod-card" onclick="openProductModal('${p.id}')">
+            <div>
+              <div class="prod-img-box">
+                <img src="${p.image}" alt="${p.title}" />
+                ${p.discountPercentage ? `<span class="discount-badge">${p.discountPercentage}% OFF</span>` : ''}
+                <button class="wish-btn ${isWish ? 'active' : ''}" onclick="toggleWishlist('${p.id}', event)">
+                  ${isWish ? '❤️' : '🤍'}
+                </button>
+              </div>
+              <div class="prod-brand">${p.brand}</div>
+              <div class="prod-title">${p.title}</div>
+              <div class="prod-rating">
+                ★★★★★ <span>(${p.reviewsCount})</span>
+              </div>
+            </div>
+            <div class="prod-bottom">
+              <div>
+                <span class="prod-price">Rs. ${p.price.toLocaleString()}</span>
+                ${p.originalPrice ? `<span class="prod-old-price">Rs. ${p.originalPrice.toLocaleString()}</span>` : ''}
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('${p.id}', event)">
+                <span>+ Add</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderReels() {
+      const container = document.getElementById('reelsGrid');
+      container.innerHTML = REELS.map(r => `
+        <div class="reel-card" onclick="showToast('Playing demo: ' + '${r.title}')">
+          <img src="${r.thumbnail}" alt="Reel" class="reel-bg" />
+          <div class="reel-overlay"></div>
+          <div class="reel-content">
+            <span class="reel-duration">${r.duration}</span>
+          </div>
+          <div class="reel-play-icon">▶</div>
+          <div class="reel-content">
+            <div class="reel-title">${r.title}</div>
+            <div class="reel-prod-tag">
+              <span>${r.prodTitle}</span>
+              <strong style="color:var(--primary);">Rs.${r.price}</strong>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderReviews() {
+      const container = document.getElementById('reviewsGrid');
+      container.innerHTML = REVIEWS.map(rev => `
+        <div class="review-card">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"${rev.comment}"</p>
+            ${rev.urdu ? `<div class="review-urdu">${rev.urdu}</div>` : ''}
+          </div>
+          <div style="border-top:1px solid #f3f4f6; padding-top:8px; margin-top:8px;">
+            <div class="review-author">${rev.author}</div>
+            <div class="review-city">📍 ${rev.city} • Verified Buyer</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // --- 4. FILTER, SEARCH & SORT ---
+    function filterCategory(cat) {
+      currentCategory = cat;
+      
+      // Update Tab active styling
+      document.querySelectorAll('.filter-tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.innerText.toLowerCase().includes(cat.toLowerCase().slice(0,4)) || (cat === 'All Categories' && btn.innerText === 'ALL'));
+      });
+
+      performSearch();
+    }
+
+    function performSearch() {
+      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const selectCat = document.getElementById('searchCategorySelect').value;
+
+      let filtered = PRODUCTS.filter(p => {
+        const matchesCategory = currentCategory === 'All Categories' || p.category === currentCategory;
+        const matchesSelect = !selectCat || p.category === selectCat;
+        const matchesQuery = !query || p.title.toLowerCase().includes(query) || p.brand.toLowerCase().includes(query) || p.category.toLowerCase().includes(query);
+        return matchesCategory && matchesSelect && matchesQuery;
+      });
+
+      renderProducts(filtered);
+    }
+
+    function sortProducts() {
+      const val = document.getElementById('sortSelect').value;
+      let sorted = [...PRODUCTS];
+      if (val === 'price-low') sorted.sort((a, b) => a.price - b.price);
+      if (val === 'price-high') sorted.sort((a, b) => b.price - a.price);
+      if (val === 'rating') sorted.sort((a, b) => b.reviewsCount - a.reviewsCount);
+      renderProducts(sorted);
+    }
+
+    // --- 5. CART & WISHLIST LOGIC ---
+    function addToCart(prodId, e) {
+      if (e) e.stopPropagation();
+      const prod = PRODUCTS.find(p => p.id === prodId);
+      if (!prod) return;
+
+      const existing = cart.find(item => item.id === prodId);
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({ ...prod, quantity: 1 });
+      }
+
+      updateCartUI();
+      showToast(`Added ${prod.brand} to cart!`);
+    }
+
+    function updateCartQty(prodId, delta) {
+      const item = cart.find(i => i.id === prodId);
+      if (!item) return;
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        cart = cart.filter(i => i.id !== prodId);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+      document.getElementById('cartCount').innerText = totalCount;
+      document.getElementById('drawerCartCount').innerText = totalCount;
+      document.getElementById('cartTotalHeader').innerText = `Rs. ${subtotal.toLocaleString()}`;
+      document.getElementById('drawerSubtotal').innerText = `Rs. ${subtotal.toLocaleString()}`;
+
+      const container = document.getElementById('cartItemsContainer');
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div style="text-align:center; padding:40px 10px; color:#6b7280;">
+            <div style="font-size:36px; margin-bottom:10px;">🛍️</div>
+            <p style="font-weight:700;">Your cart is empty</p>
+            <p style="font-size:12px; margin-top:4px;">Add Boya mics, tripods & accessories to start.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.image}" alt="${item.title}" class="cart-item-img" />
+            <div style="flex:1;">
+              <div style="font-size:12px; font-weight:800; line-height:1.2;">${item.title}</div>
+              <div style="font-size:12px; font-weight:900; color:var(--primary); margin-top:4px;">Rs. ${item.price.toLocaleString()}</div>
+              <div class="qty-controls">
+                <button class="qty-btn" onclick="updateCartQty('${item.id}', -1)">-</button>
+                <span style="font-size:12px; font-weight:800;">${item.quantity}</span>
+                <button class="qty-btn" onclick="updateCartQty('${item.id}', 1)">+</button>
+                <button onclick="updateCartQty('${item.id}', -999)" style="color:#ef4444; font-size:11px; margin-left:auto;">Remove</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function toggleWishlist(prodId, e) {
+      if (e) e.stopPropagation();
+      if (wishlist.includes(prodId)) {
+        wishlist = wishlist.filter(id => id !== prodId);
+        showToast('Removed from wishlist');
+      } else {
+        wishlist.push(prodId);
+        showToast('Added to wishlist ❤️');
+      }
+      document.getElementById('wishlistCount').innerText = wishlist.length;
+      performSearch();
+    }
+
+    // --- 6. MODALS & DRAWERS ---
+    function openCartDrawer() {
+      document.getElementById('cartOverlay').classList.add('active');
+      document.getElementById('cartDrawer').classList.add('active');
+    }
+    function closeCartDrawer() {
+      document.getElementById('cartOverlay').classList.remove('active');
+      document.getElementById('cartDrawer').classList.remove('active');
+    }
+
+    function openProductModal(prodId) {
+      const prod = PRODUCTS.find(p => p.id === prodId);
+      if (!prod) return;
+
+      const content = document.getElementById('productModalContent');
+      content.innerHTML = `
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+          <div style="border-radius:10px; overflow:hidden; background:#f9fafb;">
+            <img src="${prod.image}" alt="${prod.title}" style="width:100%; aspect-ratio:1/1; object-fit:cover;" />
+          </div>
+          <div>
+            <div style="font-size:11px; font-weight:800; color:var(--primary); text-transform:uppercase;">${prod.brand} • ${prod.category}</div>
+            <h2 style="font-size:16px; font-weight:900; line-height:1.3; margin:6px 0;">${prod.title}</h2>
+            <div style="display:flex; align-items:baseline; gap:8px; margin-bottom:12px;">
+              <span style="font-size:22px; font-weight:900; color:var(--primary);">Rs. ${prod.price.toLocaleString()}</span>
+              <span style="font-size:13px; color:#9ca3af; text-decoration:line-through;">Rs. ${prod.originalPrice.toLocaleString()}</span>
+            </div>
+            <p style="font-size:12px; color:#4b5563; line-height:1.6; margin-bottom:16px;">${prod.description}</p>
+            <div style="background:#fff7ed; border:1px solid #fed7aa; padding:8px 12px; border-radius:8px; font-size:11px; color:#9a3412; margin-bottom:16px;">
+              ⚡ <strong>100% Genuine:</strong> Rs.500 advance deposit required for Cash on Delivery.
+            </div>
+            <div style="display:flex; gap:10px;">
+              <button onclick="addToCart('${prod.id}'); closeProductModal();" style="flex:1; background:var(--primary); color:#fff; padding:12px; border-radius:8px; font-weight:900; font-size:13px; text-transform:uppercase;">
+                Add To Cart
+              </button>
+              <a href="https://wa.me/923000000000?text=Hi%2C%20I%20want%20to%20order%20${encodeURIComponent(prod.title)}%20(Rs.${prod.price})" target="_blank" style="background:#25D366; color:#fff; padding:12px 16px; border-radius:8px; font-weight:900; font-size:13px; display:flex; align-items:center; justify-content:center;">
+                WhatsApp Order
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById('productModal').classList.add('active');
+    }
+    function closeProductModal() {
+      document.getElementById('productModal').classList.remove('active');
+    }
+
+    function proceedToCheckout() {
+      if (cart.length === 0) {
+        showToast('Your cart is empty!');
+        return;
+      }
+      closeCartDrawer();
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      const delivery = 250;
+      document.getElementById('checkoutSubtotal').innerText = `Rs. ${subtotal.toLocaleString()}`;
+      document.getElementById('checkoutGrandTotal').innerText = `Rs. ${(subtotal + delivery).toLocaleString()}`;
+      document.getElementById('checkoutModal').classList.add('active');
+    }
+    function closeCheckoutModal() {
+      document.getElementById('checkoutModal').classList.remove('active');
+    }
+
+    function handlePlaceOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value;
+      const phone = document.getElementById('custPhone').value;
+      const city = document.getElementById('custCity').value;
+      const address = document.getElementById('custAddress').value;
+
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      const total = subtotal + 250;
+      const orderId = 'CM-' + Math.floor(100000 + Math.random() * 900000);
+
+      const itemsText = cart.map(i => `• ${i.title} (Qty: ${i.quantity}) - Rs.${i.price * i.quantity}`).join('%0A');
+
+      const waMsg = `*NEW ORDER - CM SHOP PAKISTAN*%0A%0A` +
+        `*Order ID:* ${orderId}%0A` +
+        `*Customer Name:* ${name}%0A` +
+        `*Phone:* ${phone}%0A` +
+        `*City:* ${city}%0A` +
+        `*Delivery Address:* ${address}%0A%0A` +
+        `*Items Ordered:*%0A${itemsText}%0A%0A` +
+        `*Order Total:* Rs. ${total.toLocaleString()}%0A` +
+        `*Advance Confirmation:* Rs. 500 Required%0A%0A` +
+        `Please send JazzCash / Easypaisa payment details for Rs.500 advance to confirm shipment.`;
+
+      cart = [];
+      updateCartUI();
+      closeCheckoutModal();
+
+      window.open(`https://wa.me/923000000000?text=${waMsg}`, '_blank');
+      showToast(`Order #${orderId} Placed! Opening WhatsApp...`);
+    }
+
+    function openWishlistModal() {
+      const container = document.getElementById('wishlistContainer');
+      const items = PRODUCTS.filter(p => wishlist.includes(p.id));
+      if (items.length === 0) {
+        container.innerHTML = `<div style="text-align:center; padding:30px; color:#6b7280;">No items saved in wishlist yet.</div>`;
+      } else {
+        container.innerHTML = items.map(p => `
+          <div style="display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid #f3f4f6;">
+            <img src="${p.image}" style="width:50px; height:50px; border-radius:6px; object-fit:cover;" />
+            <div style="flex:1;">
+              <div style="font-size:12px; font-weight:800;">${p.title}</div>
+              <div style="font-size:12px; font-weight:900; color:var(--primary);">Rs. ${p.price.toLocaleString()}</div>
+            </div>
+            <button onclick="addToCart('${p.id}'); closeWishlistModal();" style="background:var(--primary); color:#fff; padding:6px 12px; border-radius:6px; font-size:11px; font-weight:800;">
+              Add To Cart
+            </button>
+          </div>
+        `).join('');
+      }
+      document.getElementById('wishlistModal').classList.add('active');
+    }
+    function closeWishlistModal() {
+      document.getElementById('wishlistModal').classList.remove('active');
+    }
+
+    function openAccountModal() {
+      document.getElementById('accountModal').classList.add('active');
+    }
+    function closeAccountModal() {
+      document.getElementById('accountModal').classList.remove('active');
+    }
+
+    // --- 7. TOAST NOTIFIER ---
+    function showToast(msg) {
+      const toast = document.getElementById('toastBox');
+      document.getElementById('toastMsg').innerText = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3000);
+    }
+
+    // --- 8. INITIALIZATION ---
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCategories();
+      renderProducts(PRODUCTS);
+      renderReels();
+      renderReviews();
+      updateCartUI();
+    });
+  </script>
+</body>
+</html>
